@@ -9,14 +9,14 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Luo Sicheng / Site Title"
+title                    : "Name / Site Title"
 title_separator          : "-"
 name                     : &name "Luo Sicheng"
 description              : &description "Richard's personal website"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://richardluo.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : ""
-repository               : "academicpages/academicpages.github.io"
+repository               : "Rechard-luo/Rechard-luo.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -27,9 +27,9 @@ author:
   name             : "Your Sidebar Name"
   pronouns         : # example: "she/her"  
   bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
-  uri              : # URL
+  location         : "China"
+  employer         : "Xi'an Jiaotong University"
+  uri              : "https://richardluo.github.io"
   email            : "15172405013@163.com" 
 
   # Academic websites
