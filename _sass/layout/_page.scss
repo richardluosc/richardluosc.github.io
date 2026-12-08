@@ -18,21 +18,12 @@
 
 .page {
   @include breakpoint($large) {
-    @include span(10 of 12 last);
-    @include prefix(0.5 of 12);
-    @include suffix(2 of 12);
+    width: 100%;
+    max-width: 820px;
+    margin: 0 auto;
+    float: none;
+    padding-right: 0;
   }
-
-  .page__inner-wrap {
-    @include full();
-
-    .page__content,
-    .page__meta,
-    .page__share {
-      @include full();
-    }
-  }
-}
 
 .page__title {
   margin-top: 0;
