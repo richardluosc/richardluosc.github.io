@@ -111,7 +111,7 @@ redirect_from:
     <div class="cv-loc">Xi'an, China</div>
   </div>
   <div class="cv-right">
-    <div class="cv-title">B.Eng. in Automation</div>
+    <div class="cv-title">B.S. in Automation</div>
     <div class="cv-org">Xi'an Jiaotong University</div>
     <ul>
       <li>Relevant Coursework: Linear Algebra, Probability &amp; Statistics, Data Structures, Signals &amp; Systems.</li>
