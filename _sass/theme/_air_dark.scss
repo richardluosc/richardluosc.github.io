@@ -1,32 +1,32 @@
 /* ==========================================================================
-   AIR DARK THEME (Warm Charcoal Editorial Dark Mode)
+   AIR DARK THEME (Cool Midnight Slate & Sky Blue)
    ========================================================================== */
 
 /* Color codes used for the theme */
-$primary-color              : #d97757;
-$dark-primary-color         : mix(#000, $primary-color, 40%);
-$darker-primary-color       : mix(#000, $primary-color, 60%);
+$primary-color              : #38bdf8;
+$dark-primary-color         : mix(#000, $primary-color, 35%);
+$darker-primary-color       : mix(#000, $primary-color, 55%);
 $light-primary-color        : mix(#fff, $primary-color, 50%);
 $lighter-primary-color      : mix(#fff, $primary-color, 90%);
 
-$background                 : #191816;
-$background-light           : #24221f;
-$background-lighter         : #2e2b27;
-$text                       : #eae6df;
-$text-muted                 : #9e998e;
-$link                       : #d97757;
-$link-dark                  : #e89276;
-$link-light                 : #c26242;
-$footer                     : #211f1c;
-$border                     : #33302b;
-$border-dark                : #45413a;
+$background                 : #0f172a;
+$background-light           : #1e293b;
+$background-lighter         : #334155;
+$text                       : #f1f5f9;
+$text-muted                 : #94a3b8;
+$link                       : #38bdf8;
+$link-dark                  : #7dd3fc;
+$link-light                 : #0284c7;
+$footer                     : #0b1120;
+$border                     : #1e293b;
+$border-dark                : #334155;
 
 /* Color codes used for the site */
-$danger-color               : #ee5f5b;
-$info-color                 : #5bc0de;
-$notice-color               : #9e998e;
-$success-color              : #62c462;
-$warning-color              : #f89406;
+$danger-color               : #f87171;
+$info-color                 : #38bdf8;
+$notice-color               : #94a3b8;
+$success-color              : #34d399;
+$warning-color              : #fbbf24;
 
 /* Dark theme CSS variables */
 html[data-theme="dark"] {
