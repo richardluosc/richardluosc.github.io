@@ -36,3 +36,69 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+
+/* ==========================================================================
+   Custom Academic Typography & Editorial Polish
+   ========================================================================== */
+
+body {
+  font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16.5px;
+  line-height: 1.72;
+  color: #1c1b18;
+  background-color: #faf9f6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6,
+.page__title,
+.archive__item-title,
+.masthead__menu-item--lg {
+  font-family: 'Source Serif 4', 'Noto Serif SC', Georgia, Cambria, "Times New Roman", serif;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #1c1b18;
+}
+
+h2 {
+  border-bottom: 1px solid #e5e1d8;
+  padding-bottom: 0.35em;
+  margin-top: 1.8em;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* 顶部导航栏与暖纸白背景无缝融合 */
+.masthead,
+.greedy-nav,
+.greedy-nav .visible-links {
+  background-color: #faf9f6 !important;
+}
+
+.masthead {
+  border-bottom: 1px solid #e5e1d8;
+}
+
+/* 正文与列表中的链接增加克制的期刊风细下划线 */
+.page__content p a,
+.page__content li a {
+  text-decoration: none;
+  border-bottom: 1px solid rgba(184, 80, 50, 0.38);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.page__content p a:hover,
+.page__content li a:hover {
+  color: #8f3920;
+  border-bottom-color: #8f3920;
+}
+
+/* 页脚微调 */
+.page__footer {
+  background-color: #f2efe9;
+  border-top: 1px solid #e5e1d8;
+  color: #5e5b52;
+}
