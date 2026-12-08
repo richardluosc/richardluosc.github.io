@@ -14,6 +14,7 @@ redirect_from:
     <p style="margin-bottom: 0.8em;">
       <a href="mailto:15172405013@163.com">Email</a> · 
       <a href="https://github.com/richardluosc">GitHub</a> · 
+      <a href="https://www.xiaohongshu.com/user/profile/6846f2d9000000001b022230" target="_blank" rel="noopener noreferrer">Xiaohongshu</a> ·
       WeChat: R15172405013
     </p>
     <p style="margin-bottom: 0;">
