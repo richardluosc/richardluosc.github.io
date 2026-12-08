@@ -9,7 +9,6 @@ redirect_from:
 
 <img src="/images/profile.png" alt="Luo Sicheng" class="avatar-squircle">
 
-<div class="status-pill">● Automation @ XJTU · AI &amp; Optimization</div>
 
 <p style="margin-bottom: 1em;">
   <a href="mailto:15172405013@163.com">Email</a> · 
