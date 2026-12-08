@@ -97,7 +97,7 @@ redirect_from:
   <tr><td>Name</td><td>Luo Sicheng</td></tr>
   <tr><td>Academic Status</td><td>Undergraduate Student in Automation</td></tr>
   <tr><td>Affiliation</td><td>Xi'an Jiaotong University</td></tr>
-  <tr><td>Email</td><td><a href="mailto:your-email@stu.xjtu.edu.cn">your-email@stu.xjtu.edu.cn</a></td></tr>
+  <tr><td>Email</td><td><a href="15172405013@163.com">15172405013@163.com</a></td></tr>
   <tr><td>Website</td><td><a href="https://richardluosc.github.io">https://richardluosc.github.io</a></td></tr>
 </table>
 
@@ -132,7 +132,7 @@ redirect_from:
     <div class="cv-title">Undergraduate Researcher</div>
     <div class="cv-org">School of Automation Science and Engineering, Xi'an Jiaotong University</div>
     <ul>
-      <li>Advised by Prof. Haixia Bi.</li>
+      <li>Advised by Prof. Yuzhou Zhou.</li>
       <li>Working on power system supply-guarantee risk scenario generation using Physics-informed GANs and MILP/LP optimization on IEEE 118-node test systems.</li>
     </ul>
   </div>
