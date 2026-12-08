@@ -12,7 +12,7 @@ redirect_from:
   <div style="flex: 1; min-width: 260px;">
     <h1 style="margin-top: 0; margin-bottom: 0.4em;">Luo Sicheng</h1>
     <p style="margin-bottom: 0.8em;">
-      <a href="mailto:你的邮箱">Email</a> · 
+      <a href="mailto:15172405013@163.com">Email</a> · 
       <a href="https://github.com/richardluosc">GitHub</a> · 
       WeChat: R15172405013
     </p>
