@@ -39,15 +39,15 @@
 
 
 /* ==========================================================================
-   Custom Academic Typography & Editorial Polish
+   Custom Academic Typography & Editorial Polish (Light & Dark Adaptive)
    ========================================================================== */
 
 body {
   font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-size: 16.5px;
   line-height: 1.72;
-  color: #1c1b18;
-  background-color: #faf9f6;
+  color: var(--global-text-color);
+  background-color: var(--global-bg-color);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -58,11 +58,11 @@ h1, h2, h3, h4, h5, h6,
   font-family: 'Source Serif 4', 'Noto Serif SC', Georgia, Cambria, "Times New Roman", serif;
   font-weight: 600;
   letter-spacing: -0.015em;
-  color: #1c1b18;
+  color: var(--global-text-color);
 }
 
 h2 {
-  border-bottom: 1px solid #e5e1d8;
+  border-bottom: 1px solid var(--global-border-color);
   padding-bottom: 0.35em;
   margin-top: 1.8em;
 }
@@ -71,34 +71,34 @@ code, pre, tt, kbd, samp {
   font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-/* 顶部导航栏与暖纸白背景无缝融合 */
+/* 顶部导航栏与当前日/夜背景无缝融合 */
 .masthead,
 .greedy-nav,
 .greedy-nav .visible-links {
-  background-color: #faf9f6 !important;
+  background-color: var(--global-bg-color) !important;
 }
 
 .masthead {
-  border-bottom: 1px solid #e5e1d8;
+  border-bottom: 1px solid var(--global-border-color);
 }
 
 /* 正文与列表中的链接增加克制的期刊风细下划线 */
 .page__content p a,
 .page__content li a {
   text-decoration: none;
-  border-bottom: 1px solid rgba(184, 80, 50, 0.38);
+  border-bottom: 1px solid var(--global-link-color);
   transition: color 0.2s ease, border-color 0.2s ease;
 }
 
 .page__content p a:hover,
 .page__content li a:hover {
-  color: #8f3920;
-  border-bottom-color: #8f3920;
+  color: var(--global-link-color-hover);
+  border-bottom-color: var(--global-link-color-hover);
 }
 
-/* 页脚微调 */
+/* 页脚日夜自适应 */
 .page__footer {
-  background-color: #f2efe9;
-  border-top: 1px solid #e5e1d8;
-  color: #5e5b52;
+  background-color: var(--global-footer-bg-color);
+  border-top: 1px solid var(--global-border-color);
+  color: var(--global-text-color-light);
 }
