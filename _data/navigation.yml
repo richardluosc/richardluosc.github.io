@@ -13,7 +13,7 @@ main:
     url: /
 
   - title: "Blog"
-    url: /year-archive/
+    url: /blogs/
 
   - title: "Publications"
     url: /publications/
