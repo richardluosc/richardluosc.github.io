@@ -1,36 +1,36 @@
 /* ==========================================================================
-   AIR LIGHT THEME (Modern AI Lab Editorial Style)
+   AIR LIGHT THEME (Crisp Pure White & Cool Academic Blue)
    ========================================================================== */
 
 /* Color codes used for the theme */
-$primary-color              : #b85032;
-$dark-primary-color         : mix(#000, $primary-color, 40%);
-$darker-primary-color       : mix(#000, $primary-color, 60%);
+$primary-color              : #0076df;
+$dark-primary-color         : mix(#000, $primary-color, 35%);
+$darker-primary-color       : mix(#000, $primary-color, 55%);
 $light-primary-color        : mix(#fff, $primary-color, 50%);
-$lighter-primary-color      : mix(#fff, $primary-color, 90%);
+$lighter-primary-color      : mix(#fff, $primary-color, 92%);
 
-$background                 : #faf9f6;
-$background-light           : #f2efe9;
-$background-lighter         : #f7f5f0;
-$text                       : #1c1b18;
-$text-muted                 : #5e5b52;
-$link                       : #b85032;
-$link-dark                  : #8f3920;
-$link-light                 : #d46a4c;
-$footer                     : #f2efe9;
-$border                     : #e5e1d8;
-$border-dark                : #d4cfc3;
+$background                 : #ffffff;
+$background-light           : #f8fafc;
+$background-lighter         : #f1f5f9;
+$text                       : #1e293b;
+$text-muted                 : #64748b;
+$link                       : #0076df;
+$link-dark                  : #0056a3;
+$link-light                 : #3898ec;
+$footer                     : #f8fafc;
+$border                     : #e2e8f0;
+$border-dark                : #cbd5e1;
 
 /* Color codes used for the site */
-$danger-color               : #ee5f5b;
-$info-color                 : #2f7f93;
-$notice-color               : #7a8288;
-$success-color              : #62c462;
-$warning-color              : #f89406;
+$danger-color               : #ef4444;
+$info-color                 : #0284c7;
+$notice-color               : #64748b;
+$success-color              : #10b981;
+$warning-color              : #f59e0b;
 
 /* Other basic settings for the template */
 $border-radius              : 6px;
-$box-shadow                 : 0 1px 2px rgba(28, 27, 24, 0.06);
+$box-shadow                 : 0 1px 2px rgba(15, 23, 42, 0.05);
 $global-transition          : all 0.2s ease-in-out;
 $masthead-height            : 70px;
 $navicon-width              : 28px;
