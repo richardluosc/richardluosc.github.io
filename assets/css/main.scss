@@ -39,39 +39,51 @@
 
 
 /* ==========================================================================
-   Custom Academic Typography & Editorial Polish (Unified Modern Sans-Serif)
+   Custom Academic Typography (Airy Light Weight + Pure White & Cool Blue)
    ========================================================================== */
 
 body {
-  font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: 'Roboto', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 300;
   font-size: 16px;
-  line-height: 1.7;
+  line-height: 1.68;
   color: var(--global-text-color);
   background-color: var(--global-bg-color);
   -webkit-font-smoothing: antialiased;
+}
+
+/* 细字重正文搭配 500 中黑加粗，避免粗体过重破坏轻盈感 */
+strong, b {
+  font-weight: 500;
 }
 
 h1, h2, h3, h4, h5, h6,
 .page__title,
 .archive__item-title,
 .masthead__menu-item--lg {
-  font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-family: 'Roboto', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.015em;
   color: var(--global-text-color);
 }
 
+h1, .page__title {
+  font-weight: 500;
+}
+
+/* 去掉二级标题下方的通栏硬横线，改用纯粹的上下留白区隔 */
 h2 {
-  border-bottom: 1px solid var(--global-border-color);
-  padding-bottom: 0.35em;
+  border-bottom: none;
+  padding-bottom: 0;
   margin-top: 1.8em;
+  margin-bottom: 0.7em;
 }
 
 code, pre, tt, kbd, samp {
   font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-/* 顶部导航栏与当前日/夜背景无缝融合 */
+/* 顶部导航栏与纯白背景无缝融为一体 */
 .masthead,
 .greedy-nav,
 .greedy-nav .visible-links {
@@ -82,23 +94,32 @@ code, pre, tt, kbd, samp {
   border-bottom: 1px solid var(--global-border-color);
 }
 
-/* 正文与列表中的链接增加克制的细下划线 */
+.greedy-nav a {
+  font-weight: 400;
+}
+
+/* 正文与列表中的链接：保留精致细下划线，避开字母下伸笔画 */
 .page__content p a,
 .page__content li a {
-  text-decoration: none;
-  border-bottom: 1px solid var(--global-link-color);
-  transition: color 0.2s ease, border-color 0.2s ease;
+  color: var(--global-link-color);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--global-link-color) 45%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3.5px;
+  border-bottom: none;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
 }
 
 .page__content p a:hover,
 .page__content li a:hover {
   color: var(--global-link-color-hover);
-  border-bottom-color: var(--global-link-color-hover);
+  text-decoration-color: var(--global-link-color-hover);
 }
 
-/* 页脚日夜自适应 */
+/* 极简冷灰页脚 */
 .page__footer {
   background-color: var(--global-footer-bg-color);
   border-top: 1px solid var(--global-border-color);
   color: var(--global-text-color-light);
+  font-weight: 300;
 }
