@@ -39,19 +39,19 @@
 
 
 /* ==========================================================================
-   al-folio Exact Typography & Proportions Clone (for academicpages)
+   Custom Differentiated Academic Style (IBM Plex + Prussian Blue + Squircle)
    ========================================================================== */
 
-/* 1. 强制锁定全端 16px 根字号，阻止 academicpages 在大屏上放大到 20px */
+/* 1. 锁定全端 16px 根字号，阻止大屏自动放大 */
 html {
   font-size: 16px !important;
 }
 
 body {
-  font-family: 'Roboto', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: 'IBM Plex Sans', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-weight: 300;
   font-size: 16px;
-  line-height: 1.55;
+  line-height: 1.62;
   color: var(--global-text-color);
   background-color: var(--global-bg-color);
   -webkit-font-smoothing: antialiased;
@@ -61,36 +61,37 @@ strong, b {
   font-weight: 500;
 }
 
-/* 2. 复刻 al-folio 标题体系：主标题 Roboto Slab 300，次级标题 Roboto 400 */
+/* 2. IBM Plex 标题体系：主标题 IBM Plex Serif，次级标题 IBM Plex Sans */
 h1, .page__title {
-  font-family: 'Roboto Slab', 'Roboto', 'Noto Sans SC', serif;
-  font-weight: 300;
-  font-size: 2.1rem;
-  letter-spacing: -0.01em;
+  font-family: 'IBM Plex Serif', 'IBM Plex Sans', 'Noto Sans SC', serif;
+  font-weight: 400;
+  font-size: 2.05rem;
+  letter-spacing: -0.015em;
   color: var(--global-text-color);
-  margin-bottom: 0.4em;
+  margin-bottom: 0.35em;
 }
 
 h2, h3, h4, .archive__item-title {
-  font-family: 'Roboto', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-weight: 400;
+  font-family: 'IBM Plex Sans', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   color: var(--global-text-color);
   border-bottom: none;
   padding-bottom: 0;
 }
 
 h2 {
-  font-size: 1.45rem;
-  margin-top: 1.6em;
-  margin-bottom: 0.6em;
+  font-size: 1.38rem;
+  margin-top: 1.75em;
+  margin-bottom: 0.65em;
 }
 
 code, pre, tt, kbd, samp {
-  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.88em;
 }
 
-/* 3. 将顶部导航、正文与页脚全部收拢至 820px 居中窄版心 */
+/* 3. 820px 居中窄版心 */
 .masthead__inner-wrap,
 #main,
 .page__footer footer {
@@ -107,7 +108,7 @@ code, pre, tt, kbd, samp {
   padding-right: 0 !important;
 }
 
-/* 4. 极简无框导航栏 */
+/* 4. 导航栏样式 */
 .masthead,
 .greedy-nav,
 .greedy-nav .visible-links {
@@ -119,26 +120,97 @@ code, pre, tt, kbd, samp {
 }
 
 .greedy-nav a {
-  font-weight: 300;
-  font-size: 0.98rem;
+  font-family: 'IBM Plex Sans', 'Noto Sans SC', sans-serif;
+  font-weight: 400;
+  font-size: 0.96rem;
 }
 
-/* 5. 清冷学术蓝链接（默认无下划线，悬停显示下划线） */
-.page__content a {
-  color: #2698ba;
-  text-decoration: none;
-  border-bottom: none;
-}
-
-.page__content a:hover {
-  color: #1b6f88;
+/* 5. 有下划线纯净排版（普鲁士蓝 + 避让字母下伸笔画） */
+.page__content p a,
+.page__content li a {
+  color: var(--global-link-color);
   text-decoration: underline;
-  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--global-link-color) 42%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3.5px;
+  border-bottom: none;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
 }
 
-/* 6. 紧凑型页脚 */
+.page__content p a:hover,
+.page__content li a:hover {
+  color: var(--global-link-color-hover);
+  text-decoration-color: var(--global-link-color-hover);
+}
+
+/* 6. 差异化组件：14px 微圆角矩形头像 */
+.avatar-squircle {
+  width: 138px;
+  height: 138px;
+  object-fit: cover;
+  border-radius: 14px !important;
+  border: 1px solid var(--global-border-color);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+  float: right;
+  margin: 0 0 18px 28px;
+}
+
+@media (max-width: 600px) {
+  .avatar-squircle {
+    float: none;
+    display: block;
+    margin: 0 0 18px 0;
+    width: 120px;
+    height: 120px;
+  }
+}
+
+/* 7. 差异化组件：科研状态胶囊标签 */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--badge-text-color);
+  background-color: var(--badge-bg-color);
+  border: 1px solid var(--badge-border-color);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+/* 8. 差异化组件：等宽日期徽章与技术栈标签 */
+.date-badge {
+  display: inline-block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--badge-text-color);
+  background-color: var(--badge-bg-color);
+  border: 1px solid var(--badge-border-color);
+  padding: 1px 7px;
+  border-radius: 5px;
+  margin-right: 8px;
+  vertical-align: baseline;
+}
+
+.tech-tag {
+  display: inline-block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.76rem;
+  color: var(--global-text-color-light);
+  background-color: var(--global-code-background-color);
+  border: 1px solid var(--global-border-color);
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin-right: 4px;
+}
+
+/* 9. 极简页脚 */
 .page__footer {
-  background-color: var(--global-bg-color);
+  background-color: var(--global-footer-bg-color);
   border-top: 1px solid var(--global-border-color);
   color: var(--global-text-color-light);
   font-weight: 300;
