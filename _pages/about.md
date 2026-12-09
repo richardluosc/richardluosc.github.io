@@ -10,8 +10,8 @@ redirect_from:
 <img src="/images/profile.png" alt="Luo Sicheng" class="avatar-squircle">
 
 
-<p style="margin-bottom: 1em;">
-  <a href="mailto:15172405013@163.com">Email</a> · 
+<p id="contact" style="margin-bottom: 1em;">
+  <a href="mailto:你的真实邮箱地址">Email</a> · 
   <a href="https://github.com/richardluosc" target="_blank" rel="noopener noreferrer">GitHub</a> · 
   <a href="https://www.xiaohongshu.com/user/profile/6846f2d9000000001b022230" target="_blank" rel="noopener noreferrer">Xiaohongshu</a> · 
   WeChat: R15172405013
