@@ -46,4 +46,7 @@ html[data-theme="dark"] {
     --global-text-color                 : #{$text};
     --global-text-color-light           : #{$text-muted};
     --global-thead-color                : #{$background-light};
+    --badge-bg-color                    : rgba(56, 189, 248, 0.14);
+    --badge-text-color                  : #7dd3fc;
+    --badge-border-color                : rgba(56, 189, 248, 0.28);
 }

@@ -10,17 +10,28 @@
 
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      var useDark = saved === 'dark' || ((!saved || saved === 'system') && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (useDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+      }
+    } catch (e) {}
+  })();
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
+<link rel="stylesheet" href="{{ base_path }}/assets/css/main.css?v={{ site.github.build_revision | default: site.time | date: '%s' }}">
 
 {% if page.alt_url %}
   {% if page.lang == 'zh' %}
-    <link rel="alternate" hreflang="zh-CN" href="{{ site.url }}{{ base_path }}{{ page.url }}">
-    <link rel="alternate" hreflang="en" href="{{ site.url }}{{ base_path }}{{ page.alt_url }}">
+    <link rel="alternate" hreflang="zh-CN" href="{{ base_path }}{{ page.url }}">
+    <link rel="alternate" hreflang="en" href="{{ base_path }}{{ page.alt_url }}">
   {% else %}
-    <link rel="alternate" hreflang="en" href="{{ site.url }}{{ base_path }}{{ page.url }}">
-    <link rel="alternate" hreflang="zh-CN" href="{{ site.url }}{{ base_path }}{{ page.alt_url }}">
+    <link rel="alternate" hreflang="en" href="{{ base_path }}{{ page.url }}">
+    <link rel="alternate" hreflang="zh-CN" href="{{ base_path }}{{ page.alt_url }}">
   {% endif %}
 {% endif %}

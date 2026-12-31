@@ -300,3 +300,50 @@ code, pre, tt, kbd, samp {
 .greedy-nav .nav-controls > #lang-toggle:before {
   display: none;
 }
+
+/* 11. 稳定性与暗色模式细节修复 */
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#main {
+  flex: 1 0 auto;
+  width: 100%;
+}
+
+/* 桌面端不再使用 fixed 页脚，避免遮挡长页面底部文字 */
+.page__footer {
+  position: relative !important;
+  bottom: auto !important;
+  float: none !important;
+  flex-shrink: 0;
+}
+
+/* 统一导航链接底部边框厚度，消除博文详情页与列表页之间 1~2px 高度抖动 */
+.greedy-nav .visible-links .masthead__menu-item a {
+  border-bottom: 2px solid transparent;
+}
+
+.greedy-nav .visible-links .masthead__menu-item.selected a {
+  border-bottom-color: var(--global-text-color);
+}
+
+/* 确保明暗主题切换后文字立即同步变色 */
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] p,
+html[data-theme="dark"] .page__title,
+html[data-theme="dark"] .archive__item-title,
+html[data-theme="dark"] .greedy-nav .visible-links a,
+html[data-theme="dark"] .greedy-nav .nav-controls > #theme-toggle,
+html[data-theme="dark"] .greedy-nav .nav-controls > #lang-toggle {
+  color: var(--global-text-color);
+}

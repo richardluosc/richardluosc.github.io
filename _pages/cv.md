@@ -19,7 +19,7 @@ redirect_from:
 }
 .cv-info-table td {
   padding: 6px 10px;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid var(--global-border-color);
   border-top: none;
   border-left: none;
   border-right: none;
@@ -27,7 +27,7 @@ redirect_from:
 .cv-info-table td:first-child {
   font-weight: 600;
   width: 160px;
-  color: #444;
+  color: var(--global-text-color);
 }
 
 /* 左时间右内容：双栏网格布局 */
@@ -46,15 +46,16 @@ redirect_from:
 }
 .cv-date {
   display: inline-block;
-  background-color: #f0f4f8;
-  color: #1f4e78;
+  background-color: var(--badge-bg-color);
+  color: var(--badge-text-color);
+  border: 1px solid var(--badge-border-color);
   font-weight: 600;
   padding: 2px 8px;
   border-radius: 4px;
   margin-bottom: 4px;
 }
 .cv-loc {
-  color: #666;
+  color: var(--global-text-color-light);
   font-size: 0.92em;
 }
 .cv-right {
@@ -69,7 +70,7 @@ redirect_from:
   margin-bottom: 2px;
 }
 .cv-org {
-  color: #555;
+  color: var(--global-text-color-light);
   font-style: italic;
   margin-bottom: 6px;
 }
