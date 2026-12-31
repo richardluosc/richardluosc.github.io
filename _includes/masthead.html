@@ -45,13 +45,11 @@
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
             </li>
           {% endfor %}
-          <li id="theme-toggle" class="masthead__menu-item persist tail">
-            <div class="nav-controls">
-              <a id="lang-toggle" class="lang-toggle" href="{{ base_path }}{{ alt_url }}" hreflang="{% if is_zh %}en{% else %}zh-CN{% endif %}" aria-label="{% if is_zh %}Switch to English{% else %}切换到中文{% endif %}">{% if is_zh %}EN{% else %}中{% endif %}</a>
-              <button type="button" aria-label="{% if is_zh %}切换明暗主题{% else %}Toggle color theme{% endif %}"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></button>
-            </div>
-          </li>
         </ul>
+        <div class="nav-controls">
+          <button id="theme-toggle" type="button" aria-label="{% if is_zh %}切换明暗主题{% else %}Toggle color theme{% endif %}"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></button>
+          <a id="lang-toggle" class="lang-toggle" href="{{ base_path }}{{ alt_url }}" hreflang="{% if is_zh %}en{% else %}zh-CN{% endif %}" aria-label="{% if is_zh %}Switch to English{% else %}切换到中文{% endif %}">{% if is_zh %}EN{% else %}中{% endif %}</a>
+        </div>
         <button class="greedy-nav__toggle" type="button"><span class="navicon"></span></button>
         <ul class="hidden-links hidden"></ul>
       </nav>
