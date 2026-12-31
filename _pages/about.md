@@ -26,7 +26,3 @@ I am an undergraduate student majoring in Automation at Xi’an Jiaotong Univers
 * Multimodal Learning
 * Remote Sensing Image Understanding
 * Vision-Language Models
-
-## News
-
-* <span class="date-badge">2026-12</span> Launched my redesigned personal academic homepage.

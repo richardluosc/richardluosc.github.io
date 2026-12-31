@@ -23,7 +23,3 @@ alt_url: /
 * 多模态学习（Multimodal Learning）
 * 遥感图像理解（Remote Sensing Image Understanding）
 * 视觉语言模型（Vision-Language Models）
-
-## 动态
-
-* <span class="date-badge">2026-12</span> 全新改版的个人学术主页上线。
