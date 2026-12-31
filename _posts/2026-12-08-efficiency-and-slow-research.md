@@ -3,6 +3,8 @@ title: '当手段成为终点：效率、幸福与 AI 时代的“慢科研”'
 date: 2026-12-08
 permalink: /posts/2026/12/efficiency-and-slow-research/
 author_profile: false
+lang: zh
+alt_url: /posts/2026/12/efficiency-and-slow-research-en/
 excerpt: '从《人间辩论小会》出发，反思当“效率”从手段僭越为终点时，我们在 AI 时代如何守住深度思考与“慢科研”的底线。'
 tags:
   - 随笔

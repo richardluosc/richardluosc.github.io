@@ -1,0 +1,34 @@
+---
+title: "When Means Become the End: Efficiency, Happiness, and “Slow Research” in the Age of AI"
+date: 2026-12-08
+permalink: /posts/2026/12/efficiency-and-slow-research-en/
+author_profile: false
+lang: en
+alt_url: /posts/2026/12/efficiency-and-slow-research/
+excerpt: "Starting from the debate show Renjian Bianlun Xiaohui, reflecting on how efficiency can usurp the role of meaning—and how to hold onto deep thinking and “slow research” in the age of AI."
+tags:
+  - Essay
+  - Slow Research
+  - AI
+  - Reflection
+---
+
+A few days ago, I opened *Renjian Bianlun Xiaohui* to catch up on the latest episode. The debate topic was whether pursuing efficiency makes us happy or unhappy. As I watched, a lot of thoughts surfaced. It felt like a long time since I had sat down quietly to ask whether the destination of what I am doing is truly what I want, instead of pouring my energy into optimizing efficiency along the way.
+
+Pursuing efficiency can send us sprinting rapidly down the wrong road.
+
+As Professor Liu Qing asked at the very beginning: since when did we abandon the intrinsic meaning of what we do and instead make an intermediate measure—“efficiency”—our primary goal, endlessly pushing it higher? It is much like how, when people have not yet figured out what they want from life, they often adopt money as a temporary goal, chasing ever higher income and the “financial freedom” celebrated by modern society. Yet have we ever stopped to ask how much money counts as “freedom,” or whether inner fulfillment can really be reached through it? Without thinking that through, once a person’s wealth crosses a certain threshold, their perspective shifts dramatically; nudged by society’s obsession with success and elitism, a brand-new “target” appears, iterating without end. At its core, what each person truly seeks takes repeated self-questioning. It is heard in quiet moments late at night, and gradually comes into focus as we grow and deepen our understanding of the world—it is not something we are born knowing. Yet how much time does today’s environment leave us for that? With so many glittering distractions pulling at our eyes, it is effortless to spend an entire day staring at a screen. There are simply too many things that lure us out of deep thinking into shallow entertainment, draining our time until almost nothing remains.
+
+There are many things in this world that cannot be measured by efficiency; they are simply good in themselves—true, good, and beautiful.
+
+Professor Liu put it well: people say “a healthy body is the capital for revolution,” yet a healthy body does not exist for the sake of revolution—health is simply good in its own right. Going to a concert to nourish the spirit is worthwhile too; concerts routinely last several hours, yet why don’t we be “more efficient” and listen to dozens of three-minute pop songs instead? Many things cannot be quantified, and efficiency is fundamentally an input-to-output ratio. Chasing efficiency while discarding everything “inefficient” is not a path toward becoming a fuller human being. People were never meant to be trained and evaluated like machines.
+
+I am not claiming that pursuing efficiency can never bring happiness. It is just that the link between efficiency and happiness has grown far more fragile in our era. During the era of reform and opening up, rising productivity unmistakably improved ordinary people’s lives, because each technological leap meant more people could eat their fill and escape famine. Today, however, we live in an age of material abundance; most of us already have enough to get by, and spiritual richness has become more important than ever. Efficiency itself is not the enemy—moving fast on tedious execution ought to free up slow space for thinking and feeling. What truly turns against us is treating efficiency as the sole yardstick for judging everything. When the means usurp the end, no amount of day-and-night labor easily translates into genuine happiness.
+
+Thinking along these lines reminded me of the “slow research” initiative that briefly drew wide discussion.
+
+Many well-known professors and advisors stepped forward to urge undergraduates to slow down in their research instead of chasing efficiency and churning out papers at full speed. That naturally sparked plenty of pushback. In an era where AI accelerates everything seemingly without limit, research output can look like a product rolling off an assembly line, generated continuously by agents. The floor has dropped sharply; if you don’t use AI to boost output, you risk being the first one pushed out in future competition.
+
+Still, even as an undergraduate caught inside this very system, I believe the initiative came from a good place. Returning to the original debate—does higher efficiency bring happiness?—if we broaden “happiness” slightly, the original purpose of research is to advance science, push society forward, and serve human well-being. Does today’s “fast research” genuinely produce valuable breakthroughs? I don’t think so. At least looking back at my own four months of research, despite spending so much time on it, I still feel like I am standing at the starting line. Reflecting carefully, I realize the reason is precisely that I chased efficiency too hard. Before I truly understood complex work or its underlying principles, AI had already handed me the answer and the next instruction. It felt as though I had become AI’s assistant, rather than the one directing AI’s work. Excessive efficiency ended up backfiring, turning me into someone “living on a bridge.” “Slow research” matters right now and deserves to be advocated, because genuinely solid work is not mass-produced through speed; it settles out slowly through late-night self-questioning and steady absorption of knowledge from the outside world. I also believe the rapid rise of AI has already shown us that humans cannot outrun AI at efficiency or low-level repetitive tasks. What truly drives scientific progress forward are ideas refined through repeated scrutiny—work built by slowing down and thinking deeply. At least for now, AI cannot do that, and that moat of human civilization still stands. I also often wonder: even if one day AI evolves enough to refine genuinely solid ideas on its own, would the value of human deep thinking drop to zero? No. Just as a healthy body is not merely for revolution and a concert is not about efficiency, the very process of wrestling with a problem and working through confusion with our own hands is part of the subjective experience that makes “me” who I am. Without chewing through it myself, even the most perfect answer belongs to AI, not to me.
+
+The wave of AI has already swept in, and the sword of Damocles hangs above our heads. So what I hope is to be walking on the right road—not merely the most efficient one—and in an era crowded with too much noise, I will do my best to live by that.

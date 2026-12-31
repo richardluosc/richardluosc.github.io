@@ -7,7 +7,7 @@
 # NOTE that only one of the CV options should be selected, the first is for the
 #      Markdown formatted page while the second is generated using JSON.
 
-# main links links
+# main links (English)
 main:
   - title: "About"
     url: /
@@ -23,3 +23,20 @@ main:
 
   - title: "CV"
     url: /cv/
+
+# Chinese navigation links
+zh:
+  - title: "关于"
+    url: /zh/
+
+  - title: "博客"
+    url: /zh/blog/
+
+  - title: "论文"
+    url: /zh/publications/
+
+  - title: "项目"
+    url: /zh/projects/
+
+  - title: "简历"
+    url: /zh/cv/

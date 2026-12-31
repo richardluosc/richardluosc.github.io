@@ -1,24 +1,55 @@
 {% include base_path %}
+{% assign is_zh = false %}
+{% if page.lang == 'zh' %}
+  {% assign is_zh = true %}
+{% endif %}
+{% if is_zh %}
+  {% assign nav_items = site.data.navigation.zh %}
+  {% assign home_url = '/zh/' %}
+  {% assign site_brand = '罗思诚' %}
+  {% assign default_alt_url = '/' %}
+{% else %}
+  {% assign nav_items = site.data.navigation.main %}
+  {% assign home_url = '/' %}
+  {% assign site_brand = site.title %}
+  {% assign default_alt_url = '/zh/' %}
+{% endif %}
+{% assign alt_url = page.alt_url | default: default_alt_url %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
-            <a href="{{ base_path }}/">{{ site.title }}</a>
+          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == home_url or (is_zh == false and page.url == '/index.html') %}selected{% endif %}">
+            <a href="{{ base_path }}{{ home_url }}">{{ site_brand }}</a>
           </li>
-          {% for link in site.data.navigation.main %}
+          {% for link in nav_items %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item {% if page.url contains link.url and link.url != '/' %}selected{% endif %}">
+            {% assign is_selected = false %}
+            {% if link.url == '/' %}
+              {% if page.url == '/' or page.url == '/index.html' %}
+                {% assign is_selected = true %}
+              {% endif %}
+            {% elsif link.url == '/zh/' %}
+              {% if page.url == '/zh/' or page.url == '/zh/index.html' %}
+                {% assign is_selected = true %}
+              {% endif %}
+            {% elsif page.url contains link.url %}
+              {% assign is_selected = true %}
+            {% endif %}
+            <li class="masthead__menu-item {% if is_selected %}selected{% endif %}">
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
             </li>
           {% endfor %}
           <li id="theme-toggle" class="masthead__menu-item persist tail">
-            <button type="button" aria-label="Toggle color theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></button>
+            <div class="nav-controls">
+              <a id="lang-toggle" class="lang-toggle" href="{{ base_path }}{{ alt_url }}" hreflang="{% if is_zh %}en{% else %}zh-CN{% endif %}" aria-label="{% if is_zh %}Switch to English{% else %}切换到中文{% endif %}">{% if is_zh %}EN{% else %}中{% endif %}</a>
+              <button type="button" aria-label="{% if is_zh %}切换明暗主题{% else %}Toggle color theme{% endif %}"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></button>
+            </div>
           </li>
         </ul>
         <button class="greedy-nav__toggle" type="button"><span class="navicon"></span></button>

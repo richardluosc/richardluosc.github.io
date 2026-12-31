@@ -1,0 +1,29 @@
+---
+layout: archive
+title: "博客"
+permalink: /zh/blog/
+author_profile: false
+lang: zh
+alt_url: /blog/
+---
+
+{% include base_path %}
+
+<p style="color: var(--global-text-color-light); line-height: 1.75; margin-bottom: 2em;">
+  我是一个需要用文字沉淀自己的人，于是将博客当作一种输出的途径，承载一些思考的重量。很幸运与你相遇，也欢迎你就博客的内容或者任何问题<a href="/zh/#contact">与我交流 →</a>
+</p>
+
+{% assign zh_posts = site.posts | where: "lang", "zh" %}
+{% if zh_posts.size == 0 %}
+  <p>暂无文章。</p>
+{% else %}
+  {% capture written_year %}'None'{% endcapture %}
+  {% for post in zh_posts %}
+    {% capture year %}{{ post.date | date: '%Y' }}{% endcapture %}
+    {% if year != written_year %}
+      <h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>
+      {% capture written_year %}{{ year }}{% endcapture %}
+    {% endif %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endif %}

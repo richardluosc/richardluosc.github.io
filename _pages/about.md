@@ -2,6 +2,8 @@
 permalink: /
 title: "Luo Sicheng"
 author_profile: false
+lang: en
+alt_url: /zh/
 redirect_from: 
   - /about/
   - /about.html
