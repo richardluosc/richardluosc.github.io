@@ -97,7 +97,7 @@ redirect_from:
   <tr><td>Name</td><td>Luo Sicheng</td></tr>
   <tr><td>Academic Status</td><td>Undergraduate Student in Automation</td></tr>
   <tr><td>Affiliation</td><td>Xi'an Jiaotong University</td></tr>
-  <tr><td>Email</td><td><a href="15172405013@163.com">15172405013@163.com</a></td></tr>
+  <tr><td>Email</td><td><a href="mailto:15172405013@163.com">15172405013@163.com</a></td></tr>
   <tr><td>Website</td><td><a href="https://richardluosc.github.io">https://richardluosc.github.io</a></td></tr>
 </table>
 
@@ -142,16 +142,7 @@ redirect_from:
 
 ## Publications
 
-<div class="cv-row">
-  <div class="cv-left">
-    <span class="cv-date">2026</span>
-  </div>
-  <div class="cv-right">
-    <div class="cv-title">Your Paper Title Here</div>
-    <div class="cv-org">Under Review / Conference Name, 2026</div>
-    <div><strong>Sicheng Luo</strong>, Co-author A, and Co-author B.</div>
-  </div>
-</div>
+Coming soon.
 
 ---
 

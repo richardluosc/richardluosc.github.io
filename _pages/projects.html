@@ -7,8 +7,10 @@ author_profile: false
 
 {% include base_path %}
 
-
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
-
+{% if site.portfolio.size == 0 %}
+  <p>Coming soon.</p>
+{% else %}
+  {% for post in site.portfolio %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endif %}
